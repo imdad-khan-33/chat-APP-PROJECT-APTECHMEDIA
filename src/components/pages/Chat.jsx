@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { Send } from "lucide-react";
 
 const SimpleAIChat = () => {
-  const API_KEY = "AIzaSyBowWQ-fAAAyOg1dHYqCTp1afdi-SoxaMY";
+  const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
   const API_URL = `https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
 
   const [messages, setMessages] = useState([]);
